@@ -29,6 +29,9 @@ updates:
       # "Known follow-ups"), not a dependency bump.
       - dependency-name: "tailwindcss"
         update-types: ["version-update:semver-major"]
+      # tailwind-merge 3 supports Tailwind v4 only; it moves with that migration.
+      - dependency-name: "tailwind-merge"
+        update-types: ["version-update:semver-major"]
       # TypeScript 7 and ESLint 10 are outside the installed lint plugins'
       # supported ranges; recheck upstream before lifting.
       - dependency-name: "typescript"
